@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday Surprise 🎂</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ========================= -->
+<!-- OPENING SCREEN -->
+<!-- ========================= -->
+
+<div class="opening-screen" id="openingScreen">
+
+    <div class="opening-content">
+
+        <p class="opening-small">
+            Hey you... 👀
+        </p>
+
+        <h1>
+            This is <br>
+            for you.
+        </h1>
+
+        <p class="opening-text">
+            A little surprise is waiting...
+        </p>
+
+        <button id="openSurprise">
+            OPEN YOUR SURPRISE ✨
+        </button>
+
+    </div>
+
+</div>
+
+    <!-- ========================= -->
+    <!-- PIN SCREEN -->
+    <!-- ========================= -->
+
+    <div class="pin-screen">
+        <img
+    src="image/memory1.jpg"
+    alt="Memory"
+    class="pin-memory-photo"
+>
+
+    <!-- center -->
+    <div class="CENTER">
+
+        <h1>
+            SURPRISE IS WAITING
+        </h1>
+
+        <p>
+            Enter your birthday<br>
+            to unlock
+        </p>
+
+    </div>
+
+
+    <!-- center -->
+    <div class="pin-container">
+
+        <!-- PIN DOTS -->
+        <div class="pin-dots">
+
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </div>
+
+
+        <!-- KEYPAD -->
+        <div class="keypad">
+
+            <button class="number">1</button>
+            <button class="number">2</button>
+            <button class="number">3</button>
+
+            <button class="number">4</button>
+            <button class="number">5</button>
+            <button class="number">6</button>
+
+            <button class="number">7</button>
+            <button class="number">8</button>
+            <button class="number">9</button>
+
+            <button class="action" id="deleteBtn">
+                ⌫
+            </button>
+
+            <button class="number">0</button>
+
+            <button class="action" id="enterBtn">
+                →
+            </button>
+
+        </div>
+
+        <div id="message"></div>
+
+    </div>
+
+</div>
+
+    <!-- ========================= -->
+    <!-- INTRO SCREEN -->
+    <!-- ========================= -->
+
+    <div class="intro-screen" id="introScreen">
+
+        <img
+            src="image/photo1.jpg"
+            alt="Birthday Photo"
+            class="birthday-photo"
+        >
+
+        <h2>Happy Birthday 🎂</h2>
+
+        <p class="birthday-text">
+            Happy Birthday to someone who deserves all the happiness
+            in the world! 🎂✨ I hope this new year of your life brings
+            you countless reasons to smile, beautiful memories to keep
+            forever, and all the little things that make life special.
+            Keep smiling, keep shining, and never forget how special
+            you are. 💗
+        </p>
+
+        <button id="nextButton">
+            NEXT →
+        </button>
+
+    </div>
+
+
+    <!-- ========================= -->
+    <!-- THREE QUESTIONS -->
+    <!-- ========================= -->
+
+    <div class="questions-screen" id="questionsScreen">
+
+        <h1>Choose Your Surprise ✨</h1>
+
+        <p>Pick one and see what awaits you...</p>
+
+        <div class="question-buttons">
+
+            <!-- QUESTION 1 -->
+
+            <button class="question-button" id="question1">
+                💌 A Little Message
+            </button>
+
+
+            <!-- QUESTION 2 -->
+
+            <button class="question-button" id="question2">
+                🎮 A Little Game
+            </button>
+
+
+            <!-- QUESTION 3 -->
+
+            <button class="question-button" id="question3">
+                🎁 A Little Surprise
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ========================= -->
+<!-- QUESTION 1 -->
+<!-- A LITTLE MESSAGE -->
+<!-- ========================= -->
+
+<div class="message-screen" id="messageScreen">
+
+    <div class="message-content">
+
+        <h1 class="message-title">
+            A Little Message 💌
+        </h1>
+
+        <p class="message-subtitle">
+            Just a few little things I want you to know...
+        </p>
+
+
+        <!-- MESSAGE AREA -->
+
+        <div class="message-area">
+
+
+            <!-- LEFT SIDE -->
+
+            <div class="message-side left-side">
+
+                <div class="floating-message message-1">
+                    💗 Happy Birthday, dear!
+                </div>
+
+                <div class="floating-message message-2">
+                    ✨ Keep smiling always!
+                </div>
+
+                <div class="floating-message message-3">
+                    🌷 Always be happy!
+                </div>
+
+                <div class="floating-message message-4">
+                    🫶 You deserve the best!
+                </div>
+
+            </div>
+
+
+            <!-- CENTER PHOTO -->
+
+            <div class="message-photo">
+
+                <div class="photo-frame">
+
+                    <img
+                        src="image/photo1.jpg"
+                        alt="Birthday Photo"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT SIDE -->
+
+            <div class="message-side right-side">
+
+                <div class="floating-message message-5">
+                    🎀 Stay amazing!
+                </div>
+
+                <div class="floating-message message-6">
+                    💫 Keep shining!
+                </div>
+
+                <div class="floating-message message-7">
+                    🌙 May your wishes come true!
+                </div>
+
+                <div class="floating-message message-8">
+                    🍒 Never stop being you!
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- LITTLE PARAGRAPH -->
+
+        <div class="message-paragraph">
+
+            <p>
+                Some people make ordinary moments feel special,
+                and you are one of those people. 💗
+                I hope this birthday brings you beautiful memories,
+                endless smiles, and all the happiness you deserve.
+                Keep being the wonderful person you are,
+                keep laughing, keep dreaming, and most importantly,
+                keep being YOU. ✨
+            </p>
+
+        </div>
+
+
+        <!-- BACK BUTTON -->
+
+        <button id="backToQuestions">
+            ← BACK
+        </button>
+
+    </div>
+
+</div>
+
+    <!-- ========================= -->
+    <!-- QUESTION 2 GAME -->
+    <!-- ========================= -->
+
+
+
+<div class="game-screen" id="gameScreen">
+
+    <h1>Catch The Hearts 💗</h1>
+
+    <p>
+        Catch 5 hearts to unlock your reward!
+    </p>
+
+    <h2>
+        Score:
+        <span id="score">0</span>/5
+    </h2>
+
+    <div class="game-area" id="gameArea">
+
+        <button class="heart" id="heart">
+            ♥
+        </button>
+
+    </div>
+
+
+    <!-- REWARD SCREEN -->
+
+    <div class="reward-screen" id="rewardScreen">
+
+        <h1 class="yay-message">
+            YAYYYY! YOU DID IT! 🎉
+        </h1>
+
+        <button
+            class="reward-circle"
+            id="rewardCircle"
+        >
+            ✨
+        </button>
+
+
+        <div
+            class="gift-area"
+            id="giftArea"
+        >
+
+            <h2>YOUR REWARD</h2>
+
+            
+                <button class="gift-box" id="giftBox">
+
+    <span class="gift-lid"></span>
+
+    <span class="gift-body"></span>
+
+    <span class="gift-ribbon-vertical"></span>
+
+    <span class="gift-ribbon-horizontal"></span>
+
+</button>
+        
+
+        </div>
+
+
+        <div
+            class="birthday-reward"
+            id="birthdayReward"
+        >
+
+            <h1>HAPPY BIRTHDAY</h1>
+
+            <h2>DEAR 💗</h2>
+
+        </div>
+
+
+        <button id="backFromGame">
+            ← BACK
+        </button>
+
+    </div>
+
+</div>
+
+
+    
+    <!-- ================================= -->
+<!-- QUESTION 3 - A LITTLE SURPRISE -->
+<!-- ================================= -->
+
+<div class="question3-screen" id="question3Screen">
+
+    <div class="surprise-content">
+
+        <h1 class="surprise-title">
+            A Little Surprise 🎁
+        </h1>
+
+        <p class="surprise-subtitle">
+            There's something I wanted to tell you...
+        </p>
+
+
+        <!-- MEMORY PHOTOS -->
+
+        <div class="memory-photos">
+
+            <img src="image/memory1.jpg"
+                 class="memory-photo memory1">
+
+            <img src="image/memory2.jpg"
+                 class="memory-photo memory2">
+
+            <img src="image/memory3.jpg"
+                 class="memory-photo memory3">
+
+            <img src="image/memory4.jpg"
+                 class="memory-photo memory4">
+
+            <img src="image/memory5.jpg"
+                 class="memory-photo memory5">
+
+            <img src="image/memory6.jpg"
+                 class="memory-photo memory6">
+
+        </div>
+
+
+        <!-- CLOSED LETTER -->
+
+        <div class="letter-container" id="closedLetter">
+
+            <div class="envelope">
+
+                <div class="envelope-back"></div>
+
+                <div class="letter-paper"></div>
+
+                <div class="envelope-flap"></div>
+
+            </div>
+
+            <button
+                class="open-letter"
+                id="openLetter">
+
+                OPEN ME ✨
+
+            </button>
+
+        </div>
+
+
+        <!-- OPEN LETTER -->
+
+        <div
+            class="open-letter-container"
+            id="openLetterContainer">
+
+            <div class="letter-card">
+
+                <div class="letter-decoration">
+                    ✨ 💗 ✨
+                </div>
+
+                <h2>
+                    A Little Note For You
+                </h2>
+
+                <p>
+
+                    I hope you always remember how special
+                    you are. Life is full of little moments,
+                    unexpected memories, and people who make
+                    everything a little brighter.
+
+                    <br><br>
+
+                    So on your special day, I just want to wish
+                    you endless happiness, beautiful memories,
+                    and countless reasons to smile.
+
+                    <br><br>
+
+                    Keep shining, keep laughing, and keep being
+                    exactly who you are. 💗
+
+                    <br><br>
+
+                    Happy Birthday! 🎂✨
+
+                </p>
+
+                <div class="letter-signature">
+                    With lots of good wishes 💕
+                </div>
+
+            </div>
+
+
+            <!-- ONE LAST SURPRISE -->
+
+            <button
+                class="last-surprise-btn"
+                id="finalButton">
+
+                ONE LAST SURPRISE ✨
+
+            </button>
+
+
+            <button
+                class="back-surprise"
+                id="backFromSurprise">
+
+                ← BACK
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================================= -->
+<!-- FINAL BIRTHDAY SCREEN -->
+<!-- ================================= -->
+
+<div class="final-screen" id="finalScreen">
+
+    <div class="final-content">
+
+
+        <!-- CAKE -->
+
+        <div class="cake">
+
+            <!-- CANDLES -->
+
+            <div class="candles">
+
+                <div class="candle candle1">
+                    <div class="flame"></div>
+                </div>
+
+                <div class="candle candle2">
+                    <div class="flame"></div>
+                </div>
+
+                <div class="candle candle3">
+                    <div class="flame"></div>
+                </div>
+
+            </div>
+
+
+            <!-- SPRINKLES -->
+
+            <div class="sprinkles">
+
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </div>
+
+
+            <!-- TOP CREAM -->
+
+            <div class="cream cream-top"></div>
+
+
+            <!-- SECOND CAKE LAYER -->
+
+            <div class="cake-layer layer-two"></div>
+
+
+            <!-- MIDDLE CREAM -->
+
+            <div class="cream cream-middle"></div>
+
+
+            <!-- BOTTOM CAKE LAYER -->
+
+            <div class="cake-layer layer-one"></div>
+
+        </div>
+
+
+        <!-- FINAL MESSAGE -->
+
+        <div class="final-message">
+
+            <h1>
+                HAPPY BIRTHDAY
+            </h1>
+
+            <h2>
+                TO YOU! 💗
+            </h2>
+
+            <p>
+                Make a wish... ✨
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+    <!-- ========================= -->
+    <!-- JAVASCRIPT -->
+    <!-- ========================= -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
